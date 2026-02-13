@@ -1,0 +1,57 @@
+Welcome to My Website
+
+
+
+
+
+
+
+
+About This Page
+
+
+This is a clean, error-free HTML5 template. It is fully responsive, meaning it will look great on both computers and mobile phones.
+
+
+
+
+Why this code works:
+
+
+
+
+
+
+
+
+: Tells the browser this is a modern HTML5 document.
+
+
+
+
+
+
+Viewport Meta Tag: Ensures the site fits on mobile screens.
+
+
+
+
+
+
+UTF-8 Encoding: Correctly displays special characters and symbols.
+
+
+
+
+
+
+
+
+Test Interaction
+
+
+
+
+
+
+© 2026 My Website Project
